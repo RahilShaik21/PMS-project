@@ -1,0 +1,55 @@
+# ==========================================
+# Prescription Management System (PMS)
+# ==========================================
+
+# IDE & Editor files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS & Temp files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+~$*.docx
+~$*.pptx
+query
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment & Secret files
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+*.local
+
+# Backend build output (Maven)
+backend/target/
+target/
+
+# Frontend dependencies & build output (Node / Vite)
+frontend/node_modules/
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+dist/
+dist-ssr/
